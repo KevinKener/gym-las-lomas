@@ -22,9 +22,8 @@ Cambios visibles para el gimnasio y sus socios. Formato basado en [Keep a Change
 ### Cambiado
 - "Bisagra piernas fijas" pasa de Piernas y glúteos a **Core**, junto con el resto de las bisagras
   (es un abdominal, igual que su versión con disco).
-- "Peso muerto asimétrico con barra" y "Peso muerto asimétrico con mancuernas" pasan a llamarse
-  **"Peso muerto rumano asimétrico con barra"** y **"Peso muerto rumano asimétrico con mancuernas"**.
-  Los links directos con los nombres anteriores dejan de funcionar (RN-15).
+- "Peso muerto asimétrico con mancuernas" pasa a llamarse **"Peso muerto rumano asimétrico"**.
+  El link directo con el nombre anterior deja de funcionar (RN-15).
 
 ## [1.1.9] - 2026-11-24
 
