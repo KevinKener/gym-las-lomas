@@ -2,7 +2,7 @@
 
 Cambios visibles para el gimnasio y sus socios. Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
-## [Sin publicar]
+## [1.1.10] - 2026-12-07
 
 468 ejercicios en 9 categorías.
 
