@@ -2,6 +2,23 @@
 
 Cambios visibles para el gimnasio y sus socios. Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [Sin publicar]
+
+468 ejercicios en 9 categorías.
+
+### Agregado
+- 30 ejercicios nuevos con la música del gym de fondo:
+  - 13 de Piernas y glúteos: caídas de cajón, estocada atrás en déficit, estocada lateral rodilla arriba,
+    gemelos banco unilateral, gemelos equilibrio, palomitas con disco, salto + desaceleración unipodal,
+    sentadilla + empuje con disco, sentadilla de arranque con banda y con bastón, sentadilla frontal,
+    sentadilla isométrica y sentadilla unilateral cajón.
+  - 10 de Core: 5 bisagras (alternada isométrica, bolita, cruzada, isométrica, piernas fijas con disco),
+    plancha alta rodillas al pecho con pelota, 3 press palloff unipodal (isométrico, sobre cabeza y común)
+    y twist con rusa.
+  - 5 de Hombros: face pull en TRX, press arnold alternado, press cubano, press cubano acostado y rotación interna pared.
+  - 1 de Tríceps: extensiones tríceps trasnuca sentado.
+  - 1 de Pecho: lanzamientos arriba acostado.
+
 ## [1.1.9] - 2026-11-24
 
 438 ejercicios en 9 categorías.
