@@ -19,6 +19,10 @@ Cambios visibles para el gimnasio y sus socios. Formato basado en [Keep a Change
   - 1 de Tríceps: extensiones tríceps trasnuca sentado.
   - 1 de Pecho: lanzamientos arriba acostado.
 
+### Cambiado
+- "Bisagra piernas fijas" pasa de Piernas y glúteos a **Core**, junto con el resto de las bisagras
+  (es un abdominal, igual que su versión con disco).
+
 ## [1.1.9] - 2026-11-24
 
 438 ejercicios en 9 categorías.
